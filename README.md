@@ -33,5 +33,7 @@ Each solution is organized according to its problem number and name.
 Consistency is the key to improvement. One problem every day, one step closer to mastering DSA!
 
 **Keep Learning. Keep Coding. Keep Growing.** 
-Thankyou.
+
+
+* Thankyou.
 
